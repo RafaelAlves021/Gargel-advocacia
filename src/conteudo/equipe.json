@@ -1,0 +1,48 @@
+[
+  {
+    "id": "geisa",
+    "nome": "Dra. Geisa Santana Gargel",
+    "oab": "102.560",
+    "rota": "advogados/1/dra._geisa_santana_gargel.html",
+    "bio": [
+      "Advogada, especialista em Direito e Processo Penal e em Docência do Ensino Superior. Mestranda em Ciências Jurídicas junto à Universidade Americana.",
+      "Exerce a advocacia desde 1998, com ênfase em Direito Processual Penal e Execução Penal. É professora da graduação em Direito e da pós-graduação em Direito Penal e Processo Penal, nas disciplinas de Reformas Processuais Penais, Prática do Processo Penal, Leis Especiais e Execução Penal.",
+      "É sócia-fundadora do Curso Preparatório para OAB e Aperfeiçoamento Jurídico do Ex Legis – Centro de Estudos Jurídicos, onde atua como diretora acadêmica. Idealizadora e mentora do projeto Mentoria Jurídica em Execuções Penais.",
+      "Delegada de Prerrogativas da OAB/RJ nas unidades prisionais e membro do Instituto Brasileiro de Pesquisa e Educação Jurídica (IBRAPEJ)."
+    ]
+  },
+  {
+    "id": "carlos",
+    "nome": "Dr. Carlos Gargel",
+    "oab": "182.663",
+    "rota": "advogados/2/dr._carlos_gargel.html",
+    "bio": [
+      "Advogado, especialista em Psicologia Jurídica e em Docência do Ensino Superior. Mestrando em Ciências Criminológico-Forenses junto à UCES.",
+      "Exerce a advocacia com ênfase no Tribunal do Júri, em crimes contra a dignidade sexual e na Lei Maria da Penha. Atua também em Direito Penal Militar.",
+      "É professor de Direito Penal no Ex Legis – Centro de Estudos Jurídicos e professor da pós-graduação em Direito Penal e Processo Penal nas disciplinas de Justiça Penal Consensual e Justiça Restaurativa.",
+      "Delegado de Prerrogativas da OAB/RJ e membro do Instituto Brasileiro de Pesquisa e Educação Jurídica (IBRAPEJ)."
+    ]
+  },
+  {
+    "id": "carolina",
+    "nome": "Dra. Carolina Pessôa",
+    "oab": "231.249",
+    "rota": "advogados/5/dra._carolina_pessoa_.html",
+    "bio": [
+      "Advogada, especialista em Direito e Processo Civil e em Advocacia Extrajudicial. Delegada de Prerrogativas da OAB/RJ e professora do Curso de Formação de Delegados de Prerrogativas da OAB/RJ.",
+      "Idealizadora e professora dos cursos Peticionamento Eletrônico e Inovações e Ação de TOI à luz da Resolução 1000/ANEEL, no Ex Legis – Centro de Estudos Jurídicos.",
+      "Membro do Instituto Brasileiro de Pesquisa e Educação Jurídica (IBRAPEJ)."
+    ]
+  },
+  {
+    "id": "william",
+    "nome": "Dr. William Vilhete",
+    "oab": "231.560",
+    "rota": "advogados/3/dr._william_vilhete_.html",
+    "bio": [
+      "Advogado, especialista em Direito e Processo Civil, Direito Público e Docência do Ensino Superior.",
+      "Coordenador acadêmico do Ex Legis – Centro de Estudos Jurídicos no Curso Preparatório para a 1ª e a 2ª fases da OAB.",
+      "Delegado de Prerrogativas da OAB/RJ e membro do Instituto Brasileiro de Pesquisa e Educação Jurídica (IBRAPEJ)."
+    ]
+  }
+]

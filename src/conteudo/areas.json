@@ -1,0 +1,110 @@
+[
+  {
+    "id": "criminal",
+    "nome": "Advocacia Criminal",
+    "rota": "areasdeatuacao/1/advocacia_criminal.html",
+    "resumo": "Atuação em prisões em flagrante, audiências de custódia, inquéritos e Tribunal do Júri.",
+    "topicos": [
+      "Prisão em Flagrante",
+      "Audiência de Custódia",
+      "Inquérito Policial",
+      "Inquérito Policial Militar",
+      "Tribunal do Júri",
+      "Lei Maria da Penha",
+      "Crimes Militares"
+    ]
+  },
+  {
+    "id": "civel",
+    "nome": "Advocacia Cível",
+    "rota": "areasdeatuacao/2/advocacia_civel.html",
+    "resumo": "Atuação em responsabilidade civil, indenizações, cobranças e ações nos Juizados Especiais.",
+    "topicos": [
+      "Responsabilidade Civil",
+      "Acidente de trânsito",
+      "Ação de execução de título extrajudicial",
+      "Danos morais, materiais e estéticos",
+      "Ações em sede de Juizado Especial Cível",
+      "Cobranças de títulos extrajudiciais (cheques, contratos etc.)",
+      "Ações monitórias",
+      "Ações em Varas de Fazenda Pública e Juizados Fazendários (Estado, municípios, Detran e outros)"
+    ]
+  },
+  {
+    "id": "consumidor",
+    "nome": "Advocacia Consumerista",
+    "rota": "areasdeatuacao/3/advocacia_consumerista.html",
+    "resumo": "Questões nas relações de consumo com bancos, prestadoras de serviços, comerciantes e fabricantes.",
+    "topicos": [
+      "Ação de TOI (Termo de Ocorrência de Inspeção), contra empresas de energia elétrica",
+      "Ações contra administradoras de cartão de crédito",
+      "Ações contra bancos e financeiras",
+      "Ações contra empresas de telefonia fixa e móvel",
+      "Ações contra empresas de abastecimento de água",
+      "Ações indenizatórias contra restrições indevidas de crédito (SCPC / SERASA)",
+      "Ações de Danos Morais e Materiais",
+      "Ações em Juizados Especiais",
+      "Ações contra empresas de vendas de eletrodomésticos",
+      "Ações contra autorizadas e fabricantes",
+      "Ações contra todas as empresas que desrespeitam o direito do consumidor"
+    ]
+  },
+  {
+    "id": "previdenciario",
+    "nome": "Advocacia Previdenciária (INSS)",
+    "rota": "areasdeatuacao/4/advocacia_previdenciaria__inss_.html",
+    "resumo": "Pedidos de aposentadoria, pensão por morte e outros benefícios, nas vias administrativa e judicial.",
+    "topicos": [
+      "Contagem de tempo de serviço",
+      "Requerimento de aposentadoria (administrativa e judicial)",
+      "Requerimento de pensão por morte (administrativa e judicial)",
+      "Requerimento de BPC/LOAS para pessoas idosas e pessoas com deficiência (administrativo e judicial)",
+      "Requerimento e restabelecimento de auxílio-doença e aposentadoria por invalidez (judicial)",
+      "Defesa Administrativa",
+      "Ação de desbloqueio / restabelecimento de benefício previdenciário (Pensão, Aposentadoria, Auxílio Doença)",
+      "Ações indenizatórias (dano moral e material)",
+      "Ação de cobrança de valores não recebidos",
+      "Defesa em execução fiscal",
+      "Mandado de Segurança",
+      "Juizado Especial Federal",
+      "Acréscimo de 25% no valor da Aposentadoria por Invalidez (Aposentados que necessitam do auxílio permanente de uma pessoa)",
+      "Descontos consignados não reconhecidos"
+    ]
+  },
+  {
+    "id": "militar",
+    "nome": "Advocacia Militar",
+    "rota": "areasdeatuacao/5/advocacia_militar .html",
+    "resumo": "Atuação em inquéritos, processos administrativos e questões relacionadas a direitos e benefícios militares.",
+    "topicos": [
+      "Inquérito Policial Militar",
+      "Processo Administrativo Militar (PAD)",
+      "Sindicâncias",
+      "Securitário militar (seguro de vida por incapacidade ou morte)",
+      "Requerimento de Adicional de Férias para militares Agregados/Adidos",
+      "Requerimento de Adicionais: tempo de serviço (+disponibilidade) e habilitação",
+      "Requerimento de Inspeção em Grau de Recurso",
+      "Requerimento de Ajuda de Custo",
+      "Requerimento de GRAM",
+      "Requerimento de Isenção de imposto de renda",
+      "Requerimento de Auxílio Invalidez",
+      "Licenciamento indevido por questões relativas à saúde",
+      "Melhoria de Reforma",
+      "Reintegração Remunerada até término de tratamento de saúde ou reforma",
+      "Agregação e Adição - Afastar o militar das suas atividades por questões de saúde",
+      "Auxílio Invalidez",
+      "Pensão de ex-combatente",
+      "Pensão por Morte"
+    ]
+  },
+  {
+    "id": "trabalhista",
+    "nome": "Advocacia Trabalhista",
+    "rota": "areasdeatuacao/6/advocacia_trabalhista.html",
+    "resumo": "Assessoria a empresas em questões trabalhistas e defesa dos direitos do trabalhador.",
+    "topicos": [
+      "Assessoria para empresas a fim de mitigar riscos e passivos trabalhistas",
+      "Defesa dos direitos do trabalhador à luz da CLT e das normas sindicais"
+    ]
+  }
+]

@@ -1,0 +1,135 @@
+[
+  {
+    "pergunta": "Recebi um TOI da empresa de energia",
+    "titulo": "Recebi um TOI da distribuidora. O que isso significa?",
+    "rota": "artigos/toi-energia/",
+    "area": "consumidor",
+    "resumo": "O TOI é o documento em que a distribuidora registra uma ocorrência identificada em uma inspeção. Saiba o que conferir no termo e quais documentos reunir.",
+    "secoes": [
+      {
+        "titulo": "O que o TOI registra?",
+        "paragrafos": [
+          "TOI significa Termo de Ocorrência e Inspeção. A distribuidora emite o documento para registrar o que identificou durante uma inspeção diante de indício de irregularidade. A emissão do termo faz parte do procedimento de apuração previsto no art. 590 da Resolução Normativa nº 1.000/2021 da ANEEL.",
+          "Confira a data, a identificação da unidade consumidora e a descrição da ocorrência. Se recebeu uma cobrança relacionada à inspeção, guarde também a comunicação em que ela foi apresentada."
+        ]
+      },
+      {
+        "titulo": "Quais documentos reunir?",
+        "paragrafos": [
+          "Marque o que você já separou. A lista serve para organizar seus documentos e não envia informações ao escritório."
+        ],
+        "itens": [
+          "Cópia do TOI e comunicações sobre a inspeção",
+          "Faturas de energia do período informado pela distribuidora",
+          "Aviso de cobrança e demonstrativo do cálculo, se recebidos",
+          "Protocolos de atendimento e respostas da distribuidora"
+        ]
+      },
+      {
+        "titulo": "Onde pedir esclarecimentos?",
+        "paragrafos": [
+          "Use os canais oficiais da distribuidora para pedir esclarecimentos, solicitar documentos que faltam e registrar eventual discordância. Guarde o protocolo.",
+          "Se a questão continuar sem solução, a ANEEL orienta procurar a ouvidoria da distribuidora e, se necessário, registrar uma reclamação na agência."
+        ]
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "ANEEL · Regras de distribuição e Resolução Normativa nº 1.000/2021",
+        "url": "https://www.gov.br/aneel/pt-br/centrais-de-conteudos/procedimentos-regulatorios/prodist"
+      },
+      {
+        "titulo": "ANEEL · Como registrar uma reclamação",
+        "url": "https://www.gov.br/aneel/pt-br/canais_atendimento/reclame-da-distribuidora"
+      }
+    ]
+  },
+  {
+    "pergunta": "Meu pedido no INSS foi negado",
+    "titulo": "Meu pedido no INSS foi negado. O que conferir na decisão?",
+    "rota": "artigos/pedido-inss-negado/",
+    "area": "previdenciario",
+    "resumo": "Veja onde localizar a decisão do INSS, como identificar o motivo informado e o que guardar do processo.",
+    "secoes": [
+      {
+        "titulo": "Onde encontro a decisão?",
+        "paragrafos": [
+          "No Meu INSS, entre em Consultar Pedidos e abra o requerimento correspondente. Confira qual pedido foi analisado, o motivo do indeferimento e a data em que você tomou ciência da decisão.",
+          "Se precisar da íntegra, veja se o processo pode ser baixado nessa tela. O INSS também disponibiliza um serviço para solicitar cópia do processo."
+        ]
+      },
+      {
+        "titulo": "O que vale separar?",
+        "paragrafos": [
+          "Marque os itens que você já tem. As marcações ficam no navegador e não são enviadas ao escritório."
+        ],
+        "itens": [
+          "Número do protocolo do pedido",
+          "Comunicação de decisão, com o motivo informado pelo INSS",
+          "Registro da data em que você tomou ciência da decisão",
+          "Cópia do processo e dos documentos já enviados, se disponíveis"
+        ]
+      },
+      {
+        "titulo": "Onde consultar informações sobre recurso?",
+        "paragrafos": [
+          "O INSS descreve nos canais oficiais como funciona o recurso administrativo e como acompanhar seu andamento. Se estiver considerando recorrer, confira o prazo aplicável e as informações da sua decisão."
+        ]
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Gov.br · Solicitar cópia de processo no INSS",
+        "url": "https://www.gov.br/pt-br/servicos/solicitar-copia-de-processo-no-inss"
+      },
+      {
+        "titulo": "INSS · Recurso administrativo de benefício previdenciário",
+        "url": "https://www.gov.br/inss/pt-br/direitos-e-deveres/recurso/recurso-administrativo-de-beneficio-previdenciario"
+      }
+    ]
+  },
+  {
+    "pergunta": "Fui demitido e recebi os documentos da rescisão",
+    "titulo": "Rescisão do contrato de trabalho. O que conferir e guardar?",
+    "rota": "artigos/documentos-rescisao/",
+    "area": "trabalhista",
+    "resumo": "Entenda o que consta no termo de rescisão e use uma lista para organizar os documentos do desligamento.",
+    "secoes": [
+      {
+        "titulo": "O que conferir no termo de rescisão?",
+        "paragrafos": [
+          "O Termo de Rescisão do Contrato de Trabalho, ou TRCT, discrimina as parcelas do desligamento. Confira os dados do contrato, as datas, o motivo informado e as verbas e descontos listados no documento.",
+          "Guarde uma cópia do termo e dos comprovantes. A documentação complementar varia conforme a forma de desligamento."
+        ]
+      },
+      {
+        "titulo": "Quais documentos guardar?",
+        "paragrafos": [
+          "Marque o que já separou, conforme o que se aplica ao seu contrato. As marcações ficam no navegador."
+        ],
+        "itens": [
+          "Termo de Rescisão do Contrato de Trabalho",
+          "Aviso-prévio ou outra comunicação de desligamento, se houver",
+          "Contracheques recentes e comprovante do pagamento da rescisão",
+          "Extrato do FGTS e requerimento do seguro-desemprego, quando aplicáveis"
+        ]
+      },
+      {
+        "titulo": "Onde checar os registros?",
+        "paragrafos": [
+          "A Carteira de Trabalho Digital permite consultar os registros do vínculo. As páginas do Ministério do Trabalho e Emprego reúnem informações sobre as modalidades de desligamento e os requisitos do seguro-desemprego."
+        ]
+      }
+    ],
+    "fontes": [
+      {
+        "titulo": "Ministério do Trabalho e Emprego · Perguntas sobre relações de trabalho",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/acoes-e-programas/programas-projetos-acoes-obras-e-atividades/proteja/duvidas-frequentes/perguntas-frequentes"
+      },
+      {
+        "titulo": "Ministério do Trabalho e Emprego · Seguro-desemprego formal",
+        "url": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/seguro-desemprego/seguro-desemprego-formal"
+      }
+    ]
+  }
+]

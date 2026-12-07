@@ -1,0 +1,16 @@
+{
+  "nome": "Gargel & Gargel Advogados",
+  "local": "Realengo, Rio de Janeiro",
+  "endereco": "Avenida Santa Cruz, nº 46, 2º andar",
+  "cidade": "Realengo, Rio de Janeiro – RJ",
+  "cep": "21710-232",
+  "mapa": "https://www.google.com/maps/search/?api=1&query=-22.8785033%2C-43.4241944",
+  "email": "contato@gargel.com.br",
+  "whatsapp": { "numero": "5521999273008", "rotulo": "(21) 99927-3008" },
+  "whatsappAlternativo": { "numero": "5521972911590", "rotulo": "(21) 97291-1590" },
+  "apresentacao": "Prestamos assessoria e consultoria jurídica em diversas áreas do Direito, nas vias judicial e extrajudicial.",
+  "sobre": [
+    "Nossa missão é prestar assessoria e consultoria jurídica com técnica e comprometimento. Reunimos profissionais de diferentes áreas do Direito e trabalhamos com ética para encontrar caminhos viáveis na defesa dos direitos de nossos clientes, tanto na via extrajudicial quanto na judicial.",
+    "Valorizamos a comunicação antes, durante e após o processo."
+  ]
+}

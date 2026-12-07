@@ -1,0 +1,12 @@
+{
+  "name": "gargel-gargel-advogados",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node preview.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
